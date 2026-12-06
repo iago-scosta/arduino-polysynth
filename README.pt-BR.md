@@ -222,7 +222,7 @@ Os parâmetros ficam no início do arquivo.
 
 ## Licença
 
-Este projeto é licenciado sob a **GNU General Public License v3.0 (GPL-3.0)**. Veja o arquivo `LICENSE` para o texto completo.
+Este projeto é licenciado sob a **MIT License**. Veja o arquivo `LICENSE` para o texto completo.
 
 
 Arquivos 3D de Dsk001, licenciados sob a **Creative Commons (Internacional 4.0)**.
